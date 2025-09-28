@@ -1,0 +1,249 @@
+/* 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
+
+*{
+  font-family: 'Spartan', sans-serif;
+  margin:0; padding:0;
+  box-sizing: border-box;
+  outline: none; border:none;
+  text-transform: capitalize;
+  transition: all .2s linear;
+}
+
+.containerpay{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding:25px;
+  min-height: 100vh;
+  background: gainsboro;
+}
+
+.containerpay form{
+  padding:20px;
+  width:700px;
+  background: #d7a63555;
+  box-shadow: 0 5px 10px rgba(0,0,0,.1);
+  border-radius: 15px;
+}
+
+.containerpay form .row{
+  display: flex;
+  flex-wrap: wrap;
+  gap:15px;
+}
+
+.containerpay form .row .col{
+  flex:1 1 250px;
+}
+
+.containerpay form .row .col .title{
+  font-size: 20px;
+  color:#333;
+  padding-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.containerpay form .row .col .inputBox{
+  margin:15px 0;
+}
+
+.containerpay form .row .col .inputBox span{
+  margin-bottom: 10px;
+  display: block;
+}
+
+.containerpay form .row .col .inputBox input{
+  width: 100%;
+  border:1px;
+  border-radius: 5px;
+  padding:10px 15px;
+  font-size: 15px;
+  text-transform: none;
+}
+
+.containerpay form .row .col .inputBox input:focus{
+  border:1px solid #000;
+}
+
+.containerpay form .row .col .flex{
+  display: flex;
+  gap:15px;
+}
+
+.containerpay form .row .col .flex .inputBox{
+  margin-top: 5px;
+}
+
+.containerpay form .row .col .inputBox img{
+  height: 34px;
+  margin-top: 5px;
+}
+
+.containerpay form .submit-btn{
+  width: 100%;
+  padding:12px;
+  font-size: 17px;
+  background: #815f08;
+  border-radius: 5px;
+  font-weight: 600;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.containerpay form .submit-btn:hover{
+  background: #815f08;
+}
+
+
+ */
+
+
+/* *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Spartan', sans-serif;
+} */
+@font-face {
+  font-family: 'Spartan', sans-serif;
+  src: url(./Fonts/Poppins-Medium.ttf);
+}
+
+.mainstatus{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Spartan', sans-serif;
+  flex-direction: column;
+}
+.headstatus{
+  text-align: center;
+}
+.head_1status{
+  font-size: 30px;
+  font-weight: 600;
+  color: #000;
+}
+.head_1status span{
+  color: #815f08;
+}
+.head_2status{
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-top: 3px;
+}
+ul{
+  display: flex;
+  margin-top: 10px;
+}
+ul li{
+  list-style: none;
+  display: grid;
+  flex-direction: column;
+  align-items: center;
+}
+ul li .icon{
+  font-size: 35px;
+  color: #815f08;
+  margin: 0 60px;
+}
+ul li .text{
+  font-size: 14px;
+  font-weight: 600;
+  color: #815f08;
+}
+
+/* Progress Div Css  */
+
+ul li .progress{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #000;
+  margin: 14px 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  position: relative;
+  cursor: pointer;
+}
+.progress::after{
+  content: " ";
+  position: absolute;
+  width: 125px;
+  height: 5px;
+  background-color: none;
+  right: 30px;
+}
+.one::after{
+  width: 0;
+  height: 0;
+}
+ul li .progress .uil{
+  display: none;
+}
+ul li .progress p{
+  font-size: 13px;
+}
+
+/* Active Css  */
+
+ul li .active{
+  background-color: #bd9d5355;
+  display: grid;
+  place-items: center;
+}
+li .active::after{
+  background-color: #815f08;
+}
+ul li .active p{
+  display: none;
+}
+ul li .active .uil{
+  font-size: 20px;
+  display: flex;
+}
+
+/* Responsive Css  */
+
+@media (max-width: 980px) {
+  ul{
+      flex-direction: column;
+  }
+  ul li{
+      flex-direction: row;
+  }
+  ul li .progress{
+      margin: 0 30px;
+  }
+  .progress::after{
+      width: 5px;
+      height: 55px;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: -1;
+  }
+  .one::after{
+      height: 0;
+  }
+  ul li .icon{
+      margin: 15px 0;
+  }
+}
+
+@media (max-width:600px) {
+  .head .head_1status{
+      font-size: 24px;
+  }
+  .head .head_2status{
+      font-size: 16px;
+  }
+}
+
+
+
